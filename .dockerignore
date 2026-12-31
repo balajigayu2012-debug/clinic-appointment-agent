@@ -1,0 +1,5 @@
+.env
+clinic.db
+patients.*
+venv
+.git
